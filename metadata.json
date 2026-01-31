@@ -1,0 +1,5 @@
+{
+  "name": "Restorify - Pro Image Restoration",
+  "description": "Professional-grade, client-side image restoration and watermark removal tool using classical computer vision techniques.",
+  "requestFramePermissions": []
+}
